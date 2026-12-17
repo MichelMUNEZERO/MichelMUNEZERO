@@ -41,6 +41,11 @@ I build responsive, user-centric web applications with modern JavaScript framewo
 ## 📊 GitHub Contribution Stats
 
 <p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MichelMUNEZERO&theme=github_dark" alt="GitHub Stats Summary" height="180" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MichelMUNEZERO&theme=github_dark" alt="GitHub Profile Details and Contributions" height="180" />
+</p>
+
+<p align="center">
   <img src="https://streak-stats.demolab.com?user=MichelMUNEZERO&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub Streak: total contributions, current streak and longest streak" />
 </p>
 
