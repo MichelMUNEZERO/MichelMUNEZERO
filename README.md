@@ -68,8 +68,8 @@ I build responsive, user-centric web applications with modern JavaScript framewo
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MichelMUNEZERO&theme=github_dark" alt="GitHub Stats Summary" height="180" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MichelMUNEZERO&theme=github_dark" alt="GitHub Profile Details and Contributions" height="180" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MichelMUNEZERO&theme=github_dark" alt="GitHub Stats Summary" width="32%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MichelMUNEZERO&theme=github_dark" alt="GitHub Profile Details and Contributions" width="66%" />
 </p>
 
 ---
